@@ -87,7 +87,7 @@ Security is a major requirement of this project.
 
 The proposed security measures include:
 
-- Candidate network isolation.
+- Candidate network isolation for all.
 - ACL-based traffic filtering.
 - Restricted access to examination servers.
 - Protection of the centralized question bank.
