@@ -189,7 +189,7 @@ The network will be evaluated through the following tests:
 
 | Name | Registration No. | Role |
 |---|---|---|
-| Muhammad Bilal | NUM-BSCS-2024-21 | Team Lead |
+|  Bilal Ahmed Khan | NUM-BSCS-2024-21 | Team Lead |
 | Muhammad Wasif | NUM-BSCS-2024-59 | Member |
 | Muhammad Jamal | NUM-BSCS-2024-51 | Member |
 | Muhammad Naveed | NUM-BSCS-2024-54 | Member |
@@ -198,7 +198,7 @@ The network will be evaluated through the following tests:
 
 | Member | Primary Responsibilities |
 |---|---|
-| Muhammad Bilal | Head Office servers, ACL design, SSH and device security |
+|  Bilal Ahmed Khan | Head Office servers, ACL design, SSH and device security |
 | Muhammad Wasif | WAN design, OSPF, default and floating static routes, NAT/PAT, failover testing |
 | Muhammad Jamal | VLANs, trunking, DHCP, inter-VLAN routing, port security |
 | Muhammad Naveed | Project coordination, VLSM addressing, requirements documentation, final report integration |
